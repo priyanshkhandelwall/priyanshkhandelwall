@@ -139,7 +139,6 @@
 - 🏆 **Best Project Award** · Manipal University Jaipur (2024)
 - 🎆 New Year's Eve Event Volunteer · City of Sydney (Dec 2026)
 - 🎆 New Year's Eve Event Volunteer · City of Sydney (Dec 2025)
-- ✨ Event Volunteer · Vivid Sydney (2025)
 
 ---
 
