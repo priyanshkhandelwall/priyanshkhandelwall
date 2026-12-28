@@ -49,7 +49,7 @@
     <td>
       <h4 align="center">🔧 Data & Automation Analyst</h4>
       <p align="center">🏢 <b>Automatorr</b> · Sydney, AU<br/>📅 Nov 2025 – Present</p>
-      <h4 align="center">🐍 Python Developer Intern</h4>
+      <h4 align="center">🐍 Python Developer </h4>
       <p align="center">🏢 <b>Alphonic Network Solutions</b> · India<br/>📅 Aug 2024 – Jan 2025</p>
       <h4 align="center">📊 Data Analytics & Visualisation (Forage)</h4>
       <p align="center">🏢 <b>Accenture</b> · India<br/>📅 Mar 2024 – May 2024</p>
